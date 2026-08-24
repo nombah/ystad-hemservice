@@ -46,7 +46,7 @@ const copy = {
 };
 
 function HomeHeart() {
-  return <span className="about-logo-symbol" aria-hidden="true">⌂<i>♡</i></span>;
+  return <svg aria-hidden="true" viewBox="0 0 52 52" fill="none"><path className="logo-roof" d="M8 25.5 26 10l18 15.5"/><path className="logo-home" d="M13 23v18h26V23"/><path className="logo-heart" d="M26 36.5s-8-4.6-8-10.1c0-5 6.2-6.6 8-2.8 1.8-3.8 8-2.2 8 2.8 0 5.5-8 10.1-8 10.1Z"/></svg>;
 }
 
 export default function AboutPage() {
@@ -54,10 +54,10 @@ export default function AboutPage() {
   const t = copy[lang];
 
   return <main className="about-ref-page">
-    <header className="about-ref-header">
-      <a className="about-ref-brand" href="/" aria-label="Ystad Hemservice"><HomeHeart/><span>YSTAD<b>HEMSERVICE</b><small>Rent hemma, mer tid för dig!</small></span></a>
-      <nav aria-label="Main navigation"><a href="/">{lang==="sv"?"Hem":"Home"}</a><a href="/#services">{t.nav[0]}</a><a href="/#prices">{t.nav[1]}</a><a className="current" href="/om-mig">{t.nav[3]}</a><a href="/#contact">{t.nav[4]}</a></nav>
-      <div className="about-ref-actions"><div className="lang" aria-label="Language"><button className={lang==="sv"?"active":""} onClick={()=>setLang("sv")}>SV</button><span>/</span><button className={lang==="en"?"active":""} onClick={()=>setLang("en")}>EN</button></div><a href="/#quote">{t.cta}</a></div>
+    <header className="site-header">
+      <a className="brand" href="/" aria-label="Ystad Hemservice"><span className="brand-mark"><HomeHeart/></span><span className="brand-name">Ystad<b>Hemservice</b><small>Rent hemma. Lugn i vardagen.</small></span></a>
+      <nav aria-label="Main navigation"><a href="/#services">{t.nav[0]}</a><a href="/#prices">{t.nav[1]}</a><a href="/#process">{t.nav[2]}</a><a className="current" href="/om-mig">{t.nav[3]}</a><a href="/#contact">{t.nav[4]}</a></nav>
+      <div className="header-actions"><div className="lang" aria-label="Language"><button className={lang==="sv"?"active":""} onClick={()=>setLang("sv")}>SV</button><span>/</span><button className={lang==="en"?"active":""} onClick={()=>setLang("en")}>EN</button></div><a className="small-cta" href="/#quote">{t.cta}</a></div>
     </header>
 
     <section className="about-ref-hero">
@@ -83,6 +83,6 @@ export default function AboutPage() {
       <div className="about-ref-calendar">▦<small>◷</small></div><div><h2>{t.ctaTitle}</h2><p>{t.ctaText}</p></div><div className="about-ref-cta-action"><a href="/#quote">{t.cta}</a><small>✓ {t.rut}</small></div>
     </section>
 
-    <footer><div className="about-ref-brand"><HomeHeart/><span>YSTAD<b>HEMSERVICE</b></span></div><p>{t.footer}</p><div><a href="tel:+46700000000">070-000 00 00</a><a href="mailto:hej@ystadhemservice.se">hej@ystadhemservice.se</a></div><small>© 2026 Ystad Hemservice</small></footer>
+    <footer><div className="brand"><span className="brand-mark"><HomeHeart/></span><span className="brand-name">Ystad<b>Hemservice</b></span></div><p>{t.footer}</p><div><a href="tel:+46700000000">070-000 00 00</a><a href="mailto:hej@ystadhemservice.se">hej@ystadhemservice.se</a></div><small>© 2026 Ystad Hemservice</small></footer>
   </main>;
 }
