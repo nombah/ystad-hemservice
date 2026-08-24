@@ -55,7 +55,7 @@ export default function AboutPage() {
 
   return <main className="about-ref-page">
     <header className="site-header">
-      <a className="brand" href="/" aria-label="Ystad Hemservice"><span className="brand-mark"><HomeHeart/></span><span className="brand-name">Ystad<b>Hemservice</b><small>Rent hemma. Lugn i vardagen.</small></span></a>
+      <a className="brand brand-logo" href="/" aria-label="Ystad Hemservice"><img src="/ystad-hemservice-logo.png" alt="Ystad Hemservice – Rent hemma, mer tid för dig!"/></a>
       <nav aria-label="Main navigation"><a href="/#services">{t.nav[0]}</a><a href="/#prices">{t.nav[1]}</a><a href="/#process">{t.nav[2]}</a><a className="current" href="/om-mig">{t.nav[3]}</a><a href="/#contact">{t.nav[4]}</a></nav>
       <div className="header-actions"><div className="lang" aria-label="Language"><button className={lang==="sv"?"active":""} onClick={()=>setLang("sv")}>SV</button><span>/</span><button className={lang==="en"?"active":""} onClick={()=>setLang("en")}>EN</button></div><a className="small-cta" href="/#quote">{t.cta}</a></div>
     </header>
@@ -83,6 +83,6 @@ export default function AboutPage() {
       <div className="about-ref-calendar">▦<small>◷</small></div><div><h2>{t.ctaTitle}</h2><p>{t.ctaText}</p></div><div className="about-ref-cta-action"><a href="/#quote">{t.cta}</a><small>✓ {t.rut}</small></div>
     </section>
 
-    <footer><div className="brand"><span className="brand-mark"><HomeHeart/></span><span className="brand-name">Ystad<b>Hemservice</b></span></div><p>{t.footer}</p><div><a href="tel:+46700000000">070-000 00 00</a><a href="mailto:hej@ystadhemservice.se">hej@ystadhemservice.se</a></div><small>© 2026 Ystad Hemservice</small></footer>
+    <footer><div className="brand brand-logo footer-logo"><img src="/ystad-hemservice-logo.png" alt="Ystad Hemservice – Rent hemma, mer tid för dig!"/></div><p>{t.footer}</p><div><a href="tel:+46700000000">070-000 00 00</a><a href="mailto:hej@ystadhemservice.se">hej@ystadhemservice.se</a></div><small>© 2026 Ystad Hemservice</small></footer>
   </main>;
 }
