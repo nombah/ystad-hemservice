@@ -24,3 +24,7 @@ footer{background:#fff;color:var(--ink);border-top:1px solid var(--line)}footer>
 
 .hero-overlay{background:linear-gradient(90deg,rgba(10,25,23,.68) 0%,rgba(10,25,23,.46) 38%,rgba(10,25,23,.12) 65%,rgba(10,25,23,.02) 100%)}
 @media(max-width:600px){.hero-overlay{background:linear-gradient(90deg,rgba(10,25,23,.72) 0%,rgba(10,25,23,.48) 58%,rgba(10,25,23,.16) 100%)}}
+
+.small-cta,.primary,.secondary,.submit,.campaign a,.price-card a,.about-ref-cta-action>a,.success button{background:#dcebc5;color:#173f3b;border-color:#dcebc5;box-shadow:none;transition:background-color .2s ease,transform .2s ease}.small-cta:hover,.primary:hover,.secondary:hover,.submit:hover,.campaign a:hover,.price-card a:hover,.about-ref-cta-action>a:hover,.success button:hover{background:#cfe2af;transform:translateY(-1px)}
+.campaign{background:#f5f7f1;padding:18px 32px}.campaign-inner{min-height:112px;background:#fff;border:1px solid #dce4d7;border-radius:18px;padding:0 28px;box-shadow:0 12px 34px rgba(23,63,59,.08)}.campaign-badge{background:#edf4df;border-color:#cad9b7;color:#24564f}.campaign-copy>p{color:#4f716a}.campaign-copy h2 strong{color:#24564f}.campaign-copy small{color:#6e807b}.campaign a{border-radius:10px}
+@media(max-width:600px){.campaign{padding:14px 16px}.campaign-inner{padding:24px 20px;border-radius:15px}.campaign-badge{margin-bottom:22px}}
