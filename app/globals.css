@@ -21,3 +21,6 @@
 footer{background:#fff;color:var(--ink);border-top:1px solid var(--line)}footer>p{color:var(--muted)}footer small{color:#73837f}
 
 .hero-photo{background-image:url('/hero-cleaning-v2.png')}
+
+.hero-overlay{background:linear-gradient(90deg,rgba(10,25,23,.68) 0%,rgba(10,25,23,.46) 38%,rgba(10,25,23,.12) 65%,rgba(10,25,23,.02) 100%)}
+@media(max-width:600px){.hero-overlay{background:linear-gradient(90deg,rgba(10,25,23,.72) 0%,rgba(10,25,23,.48) 58%,rgba(10,25,23,.16) 100%)}}
