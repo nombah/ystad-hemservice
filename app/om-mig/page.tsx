@@ -57,7 +57,7 @@ export default function AboutPage() {
     <header className="site-header">
       <a className="brand brand-logo" href="/" aria-label="Ystad Hemservice"><img src="/ystad-hemservice-logo-transparent.png" alt="Ystad Hemservice – Rent hemma, mer tid för dig!"/></a>
       <nav aria-label="Main navigation"><a href="/#services">{t.nav[0]}</a><a href="/#prices">{t.nav[1]}</a><a href="/#process">{t.nav[2]}</a><a className="current" href="/om-mig">{t.nav[3]}</a><a href="/#contact">{t.nav[4]}</a></nav>
-      <div className="header-actions"><div className="lang" aria-label="Language"><button className={lang==="sv"?"active":""} onClick={()=>setLang("sv")}>SV</button><span>/</span><button className={lang==="en"?"active":""} onClick={()=>setLang("en")}>EN</button></div><a className="small-cta" href="/#quote">{t.cta}</a></div>
+      <div className="header-actions"><div className="lang" aria-label="Language"><button className={lang==="sv"?"active":""} aria-pressed={lang==="sv"} onClick={()=>setLang("sv")}>SV</button><span aria-hidden="true">/</span><button className={lang==="en"?"active":""} aria-pressed={lang==="en"} onClick={()=>setLang("en")}>EN</button></div><a className="small-cta" href="/#quote">{t.cta}</a></div>
     </header>
 
     <section className="about-ref-hero">
