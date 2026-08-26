@@ -40,3 +40,5 @@ footer{background:#fff;color:var(--ink);border-top:1px solid var(--line)}footer>
 @media(max-width:600px){.campaign{padding:82px 16px 18px}.campaign-inner{display:grid;grid-template-columns:1fr;padding:92px 22px 26px;gap:18px;text-align:center}.campaign-badge{position:absolute;top:-76px;left:50%;width:154px;height:154px;margin:0;transform:translateX(-50%) rotate(-8deg)}.campaign-copy{padding:0}.campaign-copy h2{font-size:24px}.campaign-copy h2 strong{font-size:32px}.campaign-inner>a{grid-column:1;justify-self:stretch;margin-top:5px;text-align:center}.campaign-inner>a span{margin-left:18px}}
 
 .lang{align-items:center;gap:2px;color:#52645f}.lang button{min-width:36px;min-height:36px;padding:0 8px;border-radius:6px;font-size:12px}.lang button:hover{background:#eef2e9;color:var(--ink)}.lang button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;background:#fff;color:var(--ink)}
+
+.artwork-section{width:100%;background:#000;line-height:0;overflow:hidden}.artwork-section img{display:block;width:100%;height:auto;object-fit:contain}.artwork-offer{border-bottom:1px solid #18231d}.artwork-services{scroll-margin-top:96px}
