@@ -54,3 +54,5 @@ body{background:var(--paper);font-size:16px;line-height:1.55;-webkit-font-smooth
 @media(max-width:600px){.hero{min-height:690px}.hero-overlay{background:linear-gradient(90deg,rgba(8,42,34,.86),rgba(8,42,34,.48))}.hero h1{font-size:50px}.hero-copy{font-size:17px}.hero-buttons a{width:100%;justify-content:space-between}.artwork-section{border-block-width:7px}.artwork-offer{border-bottom-width:7px}.artwork-services{border-top-width:0}.price-inner,.process{padding-top:80px;padding-bottom:80px}.process>h2,.quote-copy h2{font-size:40px}.price-card{border-radius:13px}.steps{gap:46px}.steps h3{font-size:25px}form{border-radius:14px}footer .footer-logo{width:160px;height:70px}}
 .steps article:last-child .step-line{display:none}
 .hero .secondary{color:#fff;background:rgba(9,49,40,.32);border-color:rgba(255,255,255,.75);font-weight:800;text-shadow:0 1px 8px rgba(0,0,0,.22)}
+.campaign-inner>a{display:inline-flex;align-items:center;justify-content:space-between;min-height:48px}
+.campaign-inner>a:focus-visible{outline:3px solid #fff;outline-offset:3px}
