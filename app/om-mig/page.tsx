@@ -11,10 +11,9 @@ const copy = {
     title: "Om mig",
     portraitAlt: "Jurgita Vesterberg, grundare av Ystad Hemservice",
     sections: [
-      <><p>Jag heter <strong>Jurgita Vesterberg</strong>,<br />och är grundare av <strong>Ystad Hemservice</strong>.</p><p>Jag kommer ursprungligen från Litauen, men har bott i Sverige i <strong>8 år</strong> och de senaste <strong>6 åren</strong> – i Ystad. Under den tiden har Ystad blivit mitt hem.</p><p>Jag tycker om stadens lugn, gemenskap och människorna som bor här.</p></>,
-      <><p>Jag har <strong>8 års erfarenhet</strong> av städning och vet därför hur mycket tid och energi det krävs för att ta hand om ett hem.</p><p>För mig handlar ett rent hem inte bara om ordning och reda. Det handlar om känslan av att komma hem till något rent och trivsamt, med mindre att tänka på och mer tid för dig själv och din familj.</p></>,
-      <><p>Det är därför jag startade <strong>Ystad Hemservice</strong>. Jag vill med min erfarenhet hjälpa invånare i Ystad och omnejd att förenkla vardagen.</p><p>För mig är det viktigt att du som låter mig ta hand om ditt hem kan känna dig trygg och veta att ditt hem blir omhändertaget med noggrannhet och ansvar.</p></>,
-      <><p>Städning är mer än bara ett arbete för mig. Jag tycker verkligen om det jag gör, och det bästa betyget jag kan få är en <strong>nöjd kund</strong> som kommer hem till ett rent och trivsamt hem.</p></>,
+      <><p>Jag heter <strong>Jurgita Vesterberg</strong> och grundade <strong>Ystad Hemservice</strong> för att ge dig mer tid till det som betyder mest.</p><p>Jag kommer från Litauen och har bott i Sverige i <strong>8 år</strong> – de senaste <strong>6 åren</strong> i Ystad, som idag är mitt hem.</p></>,
+      <><p>Med <strong>8 års erfarenhet</strong> vet jag vad som krävs för ett hem som känns riktigt rent.</p><p>För mig handlar städning om mer än ordning. Det handlar om lugn, trygghet och känslan av att kunna slappna av när du kommer hem.</p></>,
+      <><p>Jag tar hand om varje hem med <strong>noggrannhet och ansvar</strong> – precis som om det vore mitt eget.</p><p>Min största belöning är en <strong>nöjd kund</strong> som öppnar dörren och direkt känner skillnaden.</p></>,
     ],
     slogan: <>Mindre tid på städning.<strong>Mer tid för dig.</strong></>,
     cta: "Boka din städning",
@@ -25,10 +24,9 @@ const copy = {
     title: "About me",
     portraitAlt: "Jurgita Vesterberg, founder of Ystad Hemservice",
     sections: [
-      <><p>My name is <strong>Jurgita Vesterberg</strong>,<br />and I am the founder of <strong>Ystad Hemservice</strong>.</p><p>I am originally from Lithuania, but I have lived in Sweden for <strong>8 years</strong>, including the last <strong>6 years</strong> in Ystad. During that time, Ystad has become my home.</p><p>I love the town’s calm, its sense of community and the people who live here.</p></>,
-      <><p>I have <strong>8 years of cleaning experience</strong>, so I know how much time and energy it takes to care for a home.</p><p>To me, a clean home is about more than keeping things tidy. It is the feeling of coming home to a fresh, welcoming space—with less to think about and more time for yourself and your family.</p></>,
-      <><p>That is why I founded <strong>Ystad Hemservice</strong>. I want to use my experience to make everyday life easier for people in and around Ystad.</p><p>It matters to me that you feel safe inviting me into your home and know it will be cared for with attention and responsibility.</p></>,
-      <><p>Cleaning is more than a job to me. I genuinely enjoy what I do, and the best feedback I can receive is a <strong>happy customer</strong> coming home to a clean and comfortable space.</p></>,
+      <><p>My name is <strong>Jurgita Vesterberg</strong>, and I founded <strong>Ystad Hemservice</strong> to give you more time for what matters most.</p><p>I am originally from Lithuania and have lived in Sweden for <strong>8 years</strong> – the last <strong>6 years</strong> in Ystad, which is now my home.</p></>,
+      <><p>With <strong>8 years of experience</strong>, I know what it takes to make a home feel truly clean.</p><p>To me, cleaning is about more than keeping things tidy. It is about calm, security and being able to relax the moment you come home.</p></>,
+      <><p>I care for every home with <strong>attention and responsibility</strong> – just as if it were my own.</p><p>My greatest reward is a <strong>happy customer</strong> who opens the door and immediately feels the difference.</p></>,
     ],
     slogan: <>Less time spent cleaning.<strong>More time for you.</strong></>,
     cta: "Book your cleaning",
@@ -40,7 +38,6 @@ function StoryIcon({ index }: { index: number }) {
   const icons = [
     <><circle cx="24" cy="15" r="7"/><path d="M11 42v-5c0-8 5.8-13 13-13s13 5 13 13v5z"/></>,
     <><path d="M6 22 24 6l18 16"/><path d="M10 20v22h28V20"/><path d="M24 35s-7-4-7-9c0-4.7 5.5-6.2 7-2.5 1.5-3.7 7-2.2 7 2.5 0 5-7 9-7 9Z"/></>,
-    <><path d="M10 40c12-9 20-20 27-34"/><path d="M18 31c-7 0-10-4-10-9 6-1 11 1 12 7M25 23c-2-6 1-11 6-13 3 6 1 11-5 15M31 16c1-6 5-9 10-9 0 6-3 10-9 11M14 36c-6 1-10-2-12-7 6-2 11 0 13 5"/></>,
     <><path d="M24 41S7 31 7 18.5C7 7 20 5 24 14 28 5 41 7 41 18.5 41 31 24 41 24 41Z"/></>,
   ];
   return <span className="about-story-icon" aria-hidden="true"><svg viewBox="0 0 48 48">{icons[index]}</svg></span>;
@@ -51,7 +48,7 @@ function LeafDivider() {
 }
 
 function StoryBlock({ index, children }: { index: number; children: ReactNode }) {
-  return <article className="about-story-block"><StoryIcon index={index}/><div className="about-story-text">{children}{index < 3 && <LeafDivider/>}</div></article>;
+  return <article className="about-story-block"><StoryIcon index={index}/><div className="about-story-text">{children}{index < 2 && <LeafDivider/>}</div></article>;
 }
 
 export default function AboutPage() {

@@ -106,3 +106,5 @@ a.contact-card__item:hover{background:#f0f4e8;transform:translateX(2px)}
 @media(max-width:430px){.about-profile-photo{aspect-ratio:.62}}
 @media(min-width:1001px){.about-profile-photo{margin-top:58px;height:min(662px,calc(100vh - 214px));min-height:500px}}
 @media(min-width:761px) and (max-width:1000px){.about-profile-photo{margin-top:54px;height:min(596px,calc(100vh - 199px));min-height:480px}}
+.about-story-block:first-child .about-story-text p:first-child{font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.48;color:#173d25;letter-spacing:-.012em;margin-bottom:12px}.about-story-block:last-child .about-story-text p:last-child{font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#24432b}.about-story-block:last-child{margin-top:4px}.about-profile-slogan{margin-top:28px}
+@media(max-width:760px){.about-story-block:first-child .about-story-text p:first-child{font-size:18px}.about-story-block:last-child .about-story-text p:last-child{font-size:17px}.about-profile-slogan{margin-top:24px}}
