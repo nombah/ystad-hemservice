@@ -89,3 +89,18 @@ a.contact-card__item:hover{background:#f0f4e8;transform:translateX(2px)}
 @media(max-width:1000px){.about-profile-section{padding:70px 26px 55px}.about-profile-grid{grid-template-columns:minmax(340px,.9fr) minmax(380px,1.1fr);gap:38px}.about-profile-copy{padding-top:70px}.about-profile-copy h1{font-size:65px}.about-story-block{grid-template-columns:54px 1fr;gap:15px}.about-story-icon{width:54px;height:54px}.about-story-icon svg{width:35px}.about-story-text p{font-size:14px}.about-profile-slogan{grid-template-columns:62px 1fr;padding:15px 18px}.about-profile-slogan>div{font-size:25px}.about-profile-slogan strong{font-size:27px}}
 @media(max-width:760px){.about-ref-page{padding-top:78px}.about-profile-section{padding:58px 20px 42px}.about-profile-grid{display:flex;flex-direction:column;gap:0}.about-profile-copy{padding-top:46px;width:100%}.about-sparkles{top:4px;left:5px}.about-profile-copy h1{font-size:58px}.about-title-mark{margin-left:34px}.about-story-block{grid-template-columns:58px 1fr;gap:15px}.about-story-icon{width:58px;height:58px}.about-story-text p{font-size:15px;line-height:1.65}.about-profile-photo{order:2;width:100%;aspect-ratio:.68;margin-top:25px;border-radius:23px}.about-profile-slogan{order:3;width:100%;margin-top:18px}.about-corner-branch{width:230px;right:-65px;top:-25px}.about-profile-slogan>div{font-size:25px}.about-profile-slogan strong{font-size:28px}}
 @media(max-width:430px){.about-profile-section{padding-left:16px;padding-right:16px}.about-profile-copy h1{font-size:52px}.about-title-mark{width:165px;font-size:24px}.about-story-block{grid-template-columns:50px 1fr;gap:12px}.about-story-icon{width:50px;height:50px}.about-story-icon svg{width:32px;height:32px}.about-story-text p{font-size:14px}.about-profile-photo{aspect-ratio:.62}.about-profile-slogan{grid-template-columns:50px 1fr;padding:15px}.about-profile-slogan svg{width:43px}.about-profile-slogan>div{font-size:21px;padding-left:15px}.about-profile-slogan strong{font-size:24px}}
+
+/* Shared heading scale and laptop-sized About portrait */
+:root{--heading-display:clamp(50px,5vw,68px);--heading-page:clamp(44px,4vw,56px);--heading-section:clamp(38px,3.5vw,50px)}
+.hero h1{font-size:var(--heading-display)}
+.section h2,.price-section h2,.quote-section h2,.showcase-heading h2,.process>h2,.quote-copy h2{font-size:var(--heading-section)}
+.about-profile-section{padding-top:36px;padding-bottom:52px}
+.about-profile-grid{grid-template-columns:minmax(410px,1fr) minmax(420px,.9fr);column-gap:50px}
+.about-profile-copy{padding-top:54px}
+.about-profile-copy h1{font-size:var(--heading-page)}
+.about-sparkles{top:10px}
+.about-profile-photo{height:min(720px,calc(100vh - 156px));min-height:560px;aspect-ratio:auto}
+.about-profile-photo img{object-position:center 18%}
+@media(max-width:1000px){.about-profile-section{padding-top:34px}.about-profile-grid{grid-template-columns:minmax(350px,1fr) minmax(360px,.9fr);gap:34px}.about-profile-copy{padding-top:46px}.about-profile-photo{height:min(650px,calc(100vh - 145px));min-height:520px}}
+@media(max-width:760px){.about-profile-section{padding-top:50px}.about-profile-copy{padding-top:42px}.about-sparkles{top:2px}.about-profile-photo{width:100%;height:auto;min-height:0;aspect-ratio:.68}}
+@media(max-width:430px){.about-profile-photo{aspect-ratio:.62}}
