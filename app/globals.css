@@ -124,3 +124,28 @@ a.contact-card__item:hover{background:#f0f4e8;transform:translateX(2px)}
 .site-header .lang{color:rgba(255,255,255,.72);text-shadow:0 1px 8px rgba(0,0,0,.4)}
 .site-header .lang button.active{color:#fff}
 @media(max-width:600px){.site-header{border-bottom-color:rgba(255,255,255,.14)}.site-header .brand-logo img{filter:brightness(0) invert(1) drop-shadow(0 2px 7px rgba(0,0,0,.4))}}
+
+/* Transparent footer */
+footer{background:transparent;color:var(--ink);border-top:1px solid rgba(18,61,49,.14);box-shadow:none}
+footer>p{color:#4b625a}
+footer small{color:#657a72}
+footer .footer-logo{background:transparent;border-radius:0;padding:5px 8px}
+footer .footer-logo img{filter:none}
+footer a{color:var(--ink)}
+
+/* Limited-time introductory offer */
+.campaign{padding:34px 32px;background:#f3efe5;overflow:hidden}
+.campaign-inner{max-width:1180px;min-height:254px;position:relative;display:grid;grid-template-columns:minmax(300px,.8fr) minmax(250px,1.1fr) auto;grid-template-rows:auto 1fr auto;align-items:center;gap:0 48px;padding:34px 44px 26px;background:#123d31;border:0;border-radius:22px;box-shadow:0 20px 55px rgba(18,61,49,.2);color:#fff;overflow:hidden}
+.campaign-inner:before{content:"";position:absolute;width:380px;height:380px;right:-155px;top:-210px;border:1px solid rgba(220,233,189,.17);border-radius:50%;box-shadow:0 0 0 54px rgba(220,233,189,.035),0 0 0 108px rgba(220,233,189,.025);pointer-events:none}
+.campaign-kicker{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:0;color:#dce9bd;font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.campaign-kicker span{width:8px;height:8px;border-radius:50%;background:#dce9bd;box-shadow:0 0 0 5px rgba(220,233,189,.12)}
+.campaign-price{grid-column:1;display:flex;align-items:center;gap:16px;min-width:0}
+.campaign-price>strong{font:400 clamp(92px,9vw,138px)/.78 Georgia,'Times New Roman',serif;letter-spacing:-.075em;color:#dce9bd}
+.campaign-price>span{display:grid;gap:4px;color:#fff;font-size:18px;font-weight:900;line-height:1.05;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.campaign-price>span small{font-size:10px;font-weight:700;color:#afc4bc;letter-spacing:.12em}
+.campaign-inner>h2{grid-column:2;margin:0;color:#fff;font:400 clamp(31px,3.3vw,48px)/1.04 Georgia,'Times New Roman',serif;letter-spacing:-.035em;max-width:340px}
+.campaign-inner>a{grid-column:3;justify-self:end;position:relative;z-index:1;min-height:54px;margin:0;padding:0 22px;border:1px solid rgba(220,233,189,.65);border-radius:10px;background:#dce9bd;color:#123d31;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.campaign-inner>a:hover{background:#cfe0a9}
+.campaign-terms{grid-column:1/-1;color:#afc4bc;font-size:10px;letter-spacing:.045em}
+@media(max-width:900px){.campaign{padding:28px 24px}.campaign-inner{min-height:290px;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto auto;gap:8px 28px;padding:32px}.campaign-kicker{grid-column:1/-1}.campaign-price{grid-column:1}.campaign-inner>h2{grid-column:2}.campaign-inner>a{grid-column:1/-1;grid-row:3;justify-self:start;margin-top:4px}.campaign-terms{grid-row:4}}
+@media(max-width:600px){.campaign{padding:18px 14px}.campaign-inner{display:flex;min-height:0;flex-direction:column;align-items:flex-start;gap:0;padding:28px 24px 23px;border-radius:17px;text-align:left}.campaign-kicker{margin-bottom:32px;font-size:9px}.campaign-price{gap:14px}.campaign-price>strong{font-size:96px}.campaign-price>span{font-size:15px}.campaign-inner>h2{margin:-1px 0 25px;font-size:33px}.campaign-inner>a{width:100%;justify-content:space-between;margin:0}.campaign-terms{margin-top:17px;line-height:1.45}.campaign-inner:before{width:260px;height:260px;right:-145px;top:-110px}}
